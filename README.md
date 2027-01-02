@@ -43,7 +43,7 @@ The repository should be read alongside the associated research manuscript. Desc
 
 When referring to the research framework or its associated methodology, please cite the corresponding manuscript:
 
-**Development of a Modular Computational Virtual-Cell Framework Integrating Drug–Target Interactions, Intracellular Signaling, Energy Metabolism, and Vesicular Trafficking.**
+**Design and Python Implementation of a Modular Computational Virtual-Cell Framework: An Initial Architecture for Cellular Signaling, Energy Accounting, and Vesicular Trafficking.**
 
 Bibliographic details will be added following publication.
 
