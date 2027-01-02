@@ -1,0 +1,6 @@
+50/50 seeds passed all stated per-frame invariants; 50,000 frames.
+Boundary audit (descriptive; not a pass criterion):
+Free ligand radius range: 9.784200790715387 19.08990842293132
+Runs showing r > 18: 50
+Runs showing r < 10: 2
+Python: 3.12.16 NumPy: 2.3.5 Matplotlib: 3.10.8

@@ -1,0 +1,12 @@
+test_angular_indices_and_binding (__main__.VirtualCellTests.test_angular_indices_and_binding) ... ok
+test_circular_cluster_formation (__main__.VirtualCellTests.test_circular_cluster_formation) ... ok
+test_delivery_stops_atp_consumption (__main__.VirtualCellTests.test_delivery_stops_atp_consumption) ... ok
+test_queue_delays (__main__.VirtualCellTests.test_queue_delays) ... ok
+test_repeated_simulation_and_invariants (__main__.VirtualCellTests.test_repeated_simulation_and_invariants) ... ok
+test_signal_cap_and_decay (__main__.VirtualCellTests.test_signal_cap_and_decay) ... ok
+test_synchronous_atp_and_bounds (__main__.VirtualCellTests.test_synchronous_atp_and_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.312s
+
+OK
