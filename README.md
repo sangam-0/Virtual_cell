@@ -4,7 +4,7 @@
 
 This repository serves as the **supporting documentation repository** for the research work entitled:
 
-*Development of a Modular Computational Virtual-Cell Framework Integrating Drug–Target Interactions, Intracellular Signaling, Energy Metabolism, and Vesicular Trafficking.*
+*Design and Python Implementation of a Modular Computational Virtual-Cell Framework: An Initial Architecture for Cellular Signaling, Energy Accounting, and Vesicular Trafficking.*
 
 The project presents the development of a modular computational framework designed to represent selected aspects of eukaryotic cellular organization and intracellular processes, including drug–target interactions, intracellular signaling, energy metabolism, and vesicular trafficking.
 
